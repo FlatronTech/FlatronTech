@@ -11,7 +11,7 @@
 
 ## Upcoming projects:
 
-=== None, again. ===
+- 🌍 Velocity - GruzNET succesor, with its own rust engine.
 
 ## Discontinued Projects:
 - 💿 **[EnderOS](https://github.com/FlatronTech/Ender-OS)** - [*] 30/07/2026
